@@ -1,0 +1,9 @@
+model,text,run,accuracy,precision,recall,specificity,f1,auc,tp,tn,fp,fn,ms_per_text
+RNN,raw text,rnn_raw_lr0.001_h128,0.9321,0.9446,0.918,0.9461,0.9311,0.9752,4380,4514,257,391,0.0989
+RNN,preprocessed,rnn_pre_lr0.001_h128,0.9216,0.9292,0.9128,0.9304,0.9209,0.9679,4355,4439,332,416,0.0537
+LSTM,raw text,lstm_raw_lr0.001_h256,0.9823,0.9806,0.9841,0.9805,0.9823,0.9979,4695,4678,93,76,0.1065
+LSTM,preprocessed,lstm_pre_lr0.001_h256,0.9533,0.9536,0.9528,0.9537,0.9532,0.9894,4546,4550,221,225,0.06
+BERT,raw text,bert_raw_ft_required_u4_lr2e-05,0.9961,0.996,0.9962,0.996,0.9961,0.9999,4753,4752,19,18,2.018
+BERT,preprocessed,bert_pre_ft_required_u2_lr2e-05,0.9735,0.972,0.9751,0.9719,0.9735,0.9967,4652,4637,134,119,1.11
+RoBERTa,raw text,roberta_raw_ft_two_layer_u2_lr5e-05,0.998,0.9969,0.9992,0.9969,0.998,0.9994,4767,4756,15,4,2.0517
+RoBERTa,preprocessed,roberta_pre_ft_required_u2_lr5e-05,0.9803,0.9783,0.9824,0.9782,0.9803,0.9982,4687,4667,104,84,1.1066

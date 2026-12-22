@@ -1,0 +1,52 @@
+{
+ "name": "bert_raw_ft_two_layer_u2_lr2e-05",
+ "config": {
+  "kind": "bert",
+  "variant": "raw",
+  "stage": "finetune",
+  "head": "two_layer",
+  "dropout": 0.1,
+  "unfreeze": 2,
+  "init_from": "bert_raw_frozen_two_layer_lr0.001_do0.1",
+  "max_len": 256,
+  "train_texts": 33418,
+  "lr": 2e-05,
+  "epochs": 2,
+  "schedule": "linear",
+  "optimizer": "Adam",
+  "loss": "BCEWithLogits",
+  "batch_size": 16,
+  "seed": 42,
+  "amp": true
+ },
+ "total_params": 109088769,
+ "trainable_params": 14372865,
+ "train_loss": [
+  0.035285715765556204,
+  0.0077122944394502424
+ ],
+ "train_acc": [
+  0.990125082290981,
+  0.9976360045484469
+ ],
+ "val_loss": [
+  0.029812314134057456,
+  0.03237072092551328
+ ],
+ "val_acc": [
+  0.9949685534591195,
+  0.9955974842767296
+ ],
+ "val_f1": [
+  0.9949727691663176,
+  0.9956039355243876
+ ],
+ "epoch_time": [
+  129.07778024673462,
+  139.2978105545044
+ ],
+ "best_val_acc": 0.9955974842767296,
+ "best_epoch": 2,
+ "train_time_sec": 268.62921929359436,
+ "epochs_run": 2
+}

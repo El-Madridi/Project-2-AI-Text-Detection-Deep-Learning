@@ -1,0 +1,21 @@
+{
+  "n_texts": 47730,
+  "n_questions": 23865,
+  "n_train": 33418,
+  "n_val": 4770,
+  "n_test": 9542,
+  "by_source": {
+    "finance": 3933,
+    "medicine": 1246,
+    "open_qa": 1187,
+    "reddit_eli5": 16657,
+    "wiki_csai": 842
+  },
+  "seed": 42,
+  "split": "70/10/20 grouped by question, stratified by source",
+  "words_median_human": 94.0,
+  "words_median_ai": 177.0,
+  "empty_after_preprocessing": 0,
+  "max_len_rnn": 256,
+  "max_len_transformer": 256
+}

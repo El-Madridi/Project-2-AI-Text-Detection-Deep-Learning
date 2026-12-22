@@ -1,0 +1,16 @@
+{
+ "kind": "bert",
+ "variant": "raw",
+ "stage": "frozen",
+ "head": "two_layer",
+ "dropout": 0.1,
+ "unfreeze": 0,
+ "lr": 0.0001,
+ "epochs": 15,
+ "schedule": "constant",
+ "optimizer": "Adam",
+ "loss": "BCEWithLogits",
+ "batch_size": 128,
+ "seed": 42,
+ "amp": false
+}

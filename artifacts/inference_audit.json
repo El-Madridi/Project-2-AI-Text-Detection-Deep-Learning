@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "models": {
+    "rnn/raw": "rnn_raw_lr0.001_h128",
+    "rnn/pre": "rnn_pre_lr0.001_h128",
+    "lstm/raw": "lstm_raw_lr0.001_h256",
+    "lstm/pre": "lstm_pre_lr0.001_h256",
+    "bert/raw": "bert_raw_ft_required_u4_lr2e-05",
+    "bert/pre": "bert_pre_ft_required_u2_lr2e-05",
+    "roberta/raw": "roberta_raw_ft_two_layer_u2_lr5e-05",
+    "roberta/pre": "roberta_pre_ft_required_u2_lr5e-05"
+  },
+  "demo_predictions": 32,
+  "threshold": 0.5,
+  "custom_inference": {
+    "model": "roberta_raw_ft_two_layer_u2_lr5e-05",
+    "predicted_class": 0,
+    "label": "human",
+    "ai_probability": 3.519785061217753e-15,
+    "threshold": 0.5,
+    "note": "Statistical estimate, not proof of authorship."
+  },
+  "note": "Actual inference on illustrative texts; not a test accuracy measurement."
+}

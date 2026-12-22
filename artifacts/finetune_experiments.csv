@@ -1,0 +1,11 @@
+run,model,variant,stage,head,lr,dropout,hidden,unfreeze,batch,epochs,best_epoch,best_val_acc,final_train_acc,trainable_M,train_time_min
+bert_pre_ft_required_u2_lr2e-05,bert,pre,finetune,required,2e-05,0.3,,2,16,2,2,0.9751,0.9809,14.74,3.5
+bert_raw_ft_required_u2_lr2e-05,bert,raw,finetune,required,2e-05,0.3,,2,16,2,2,0.9958,0.9971,14.74,4.4
+bert_raw_ft_required_u2_lr5e-05,bert,raw,finetune,required,5e-05,0.3,,2,16,2,2,0.9948,0.9978,14.74,4.4
+bert_raw_ft_required_u4_lr2e-05,bert,raw,finetune,required,2e-05,0.3,,4,16,2,2,0.996,0.9983,28.92,5.6
+bert_raw_ft_two_layer_u2_lr2e-05,bert,raw,finetune,two_layer,2e-05,0.1,,2,16,2,2,0.9956,0.9976,14.37,4.5
+roberta_pre_ft_required_u2_lr5e-05,roberta,pre,finetune,required,5e-05,0.1,,2,16,2,2,0.9801,0.9845,14.74,3.3
+roberta_raw_ft_required_u2_lr2e-05,roberta,raw,finetune,required,2e-05,0.1,,2,16,2,2,0.9985,0.9989,14.74,4.5
+roberta_raw_ft_required_u2_lr5e-05,roberta,raw,finetune,required,5e-05,0.1,,2,16,2,2,0.999,0.999,14.74,4.5
+roberta_raw_ft_required_u4_lr5e-05,roberta,raw,finetune,required,5e-05,0.1,,4,16,2,2,0.9992,0.9993,28.92,5.7
+roberta_raw_ft_two_layer_u2_lr5e-05,roberta,raw,finetune,two_layer,5e-05,0.3,,2,16,2,2,0.9994,0.9993,14.37,4.5

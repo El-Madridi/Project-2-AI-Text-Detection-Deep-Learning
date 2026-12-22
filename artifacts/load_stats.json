@@ -1,0 +1,22 @@
+{
+  "reddit_eli5": {
+    "questions": 17112,
+    "eligible": 16657
+  },
+  "open_qa": {
+    "questions": 1187,
+    "eligible": 1187
+  },
+  "wiki_csai": {
+    "questions": 842,
+    "eligible": 842
+  },
+  "medicine": {
+    "questions": 1248,
+    "eligible": 1246
+  },
+  "finance": {
+    "questions": 3933,
+    "eligible": 3933
+  }
+}

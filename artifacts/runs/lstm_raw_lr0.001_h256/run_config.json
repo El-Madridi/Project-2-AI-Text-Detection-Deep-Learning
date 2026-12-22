@@ -1,0 +1,19 @@
+{
+ "kind": "lstm",
+ "variant": "raw",
+ "stage": "scratch",
+ "vocab_size": 20000,
+ "emb_dim": 100,
+ "hidden": 256,
+ "dropout": 0.3,
+ "tag": "hid",
+ "head": "mlp64",
+ "lr": 0.001,
+ "epochs": 10,
+ "schedule": "constant",
+ "optimizer": "Adam",
+ "loss": "BCEWithLogits",
+ "batch_size": 64,
+ "seed": 42,
+ "amp": false
+}

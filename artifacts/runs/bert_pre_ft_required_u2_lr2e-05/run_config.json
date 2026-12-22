@@ -1,0 +1,19 @@
+{
+ "kind": "bert",
+ "variant": "pre",
+ "stage": "finetune",
+ "head": "required",
+ "dropout": 0.3,
+ "unfreeze": 2,
+ "init_from": "bert_pre_frozen_required_lr0.0001_do0.3",
+ "max_len": 256,
+ "train_texts": 33418,
+ "lr": 2e-05,
+ "epochs": 2,
+ "schedule": "linear",
+ "optimizer": "Adam",
+ "loss": "BCEWithLogits",
+ "batch_size": 16,
+ "seed": 42,
+ "amp": true
+}

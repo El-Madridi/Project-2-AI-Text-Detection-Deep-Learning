@@ -1,0 +1,19 @@
+{
+ "kind": "roberta",
+ "variant": "raw",
+ "stage": "finetune",
+ "head": "required",
+ "dropout": 0.1,
+ "unfreeze": 4,
+ "init_from": "roberta_raw_frozen_required_lr0.001_do0.1",
+ "max_len": 256,
+ "train_texts": 33418,
+ "lr": 5e-05,
+ "epochs": 2,
+ "schedule": "linear",
+ "optimizer": "Adam",
+ "loss": "BCEWithLogits",
+ "batch_size": 16,
+ "seed": 42,
+ "amp": true
+}

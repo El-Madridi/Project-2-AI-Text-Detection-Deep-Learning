@@ -1,0 +1,52 @@
+{
+ "name": "bert_raw_ft_required_u2_lr5e-05",
+ "config": {
+  "kind": "bert",
+  "variant": "raw",
+  "stage": "finetune",
+  "head": "required",
+  "dropout": 0.3,
+  "unfreeze": 2,
+  "init_from": "bert_raw_frozen_required_lr0.0001_do0.3",
+  "max_len": 256,
+  "train_texts": 33418,
+  "lr": 5e-05,
+  "epochs": 2,
+  "schedule": "linear",
+  "optimizer": "Adam",
+  "loss": "BCEWithLogits",
+  "batch_size": 16,
+  "seed": 42,
+  "amp": true
+ },
+ "total_params": 109457921,
+ "trainable_params": 14742017,
+ "train_loss": [
+  0.04774056666342439,
+  0.008684813943682153
+ ],
+ "train_acc": [
+  0.9875216948949668,
+  0.9978155485067928
+ ],
+ "val_loss": [
+  0.03233478134579117,
+  0.029753610752927703
+ ],
+ "val_acc": [
+  0.9920335429769392,
+  0.9947589098532494
+ ],
+ "val_f1": [
+  0.9919966301600674,
+  0.9947709684166492
+ ],
+ "epoch_time": [
+  130.42887926101685,
+  130.35450673103333
+ ],
+ "best_val_acc": 0.9947589098532494,
+ "best_epoch": 2,
+ "train_time_sec": 261.0471827983856,
+ "epochs_run": 2
+}

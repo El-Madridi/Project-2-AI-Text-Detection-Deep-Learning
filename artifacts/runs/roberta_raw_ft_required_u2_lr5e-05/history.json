@@ -1,0 +1,52 @@
+{
+ "name": "roberta_raw_ft_required_u2_lr5e-05",
+ "config": {
+  "kind": "roberta",
+  "variant": "raw",
+  "stage": "finetune",
+  "head": "required",
+  "dropout": 0.1,
+  "unfreeze": 2,
+  "init_from": "roberta_raw_frozen_required_lr0.001_do0.1",
+  "max_len": 256,
+  "train_texts": 33418,
+  "lr": 5e-05,
+  "epochs": 2,
+  "schedule": "linear",
+  "optimizer": "Adam",
+  "loss": "BCEWithLogits",
+  "batch_size": 16,
+  "seed": 42,
+  "amp": true
+ },
+ "total_params": 124621313,
+ "trainable_params": 14742017,
+ "train_loss": [
+  0.07073345392157923,
+  0.0057861480536995
+ ],
+ "train_acc": [
+  0.9924890777425339,
+  0.9990424322221557
+ ],
+ "val_loss": [
+  0.024579331310426104,
+  0.007620804840448202
+ ],
+ "val_acc": [
+  0.9981132075471698,
+  0.9989517819706499
+ ],
+ "val_f1": [
+  0.9981104346000419,
+  0.9989524408129059
+ ],
+ "epoch_time": [
+  133.06922602653503,
+  134.1956865787506
+ ],
+ "best_val_acc": 0.9989517819706499,
+ "best_epoch": 2,
+ "train_time_sec": 267.53066086769104,
+ "epochs_run": 2
+}

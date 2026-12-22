@@ -1,0 +1,13 @@
+run,model,variant,stage,head,lr,dropout,hidden,unfreeze,batch,epochs,best_epoch,best_val_acc,final_train_acc,trainable_M,train_time_min,gap
+lstm_pre_lr0.001_h128,lstm,pre,scratch,mlp64,0.001,0.3,128,,64,10,10,0.948,0.9831,2.13,1.8,0.0351
+lstm_pre_lr0.001_h256,lstm,pre,scratch,mlp64,0.001,0.3,256,,64,10,7,0.9526,0.9861,2.38,1.7,0.0335
+lstm_pre_lr0.003_h128,lstm,pre,scratch,mlp64,0.003,0.3,128,,64,10,9,0.9516,0.9895,2.13,1.8,0.0379
+lstm_raw_lr0.001_h128,lstm,raw,scratch,mlp64,0.001,0.3,128,,64,10,9,0.9633,0.9916,2.13,2.7,0.0283
+lstm_raw_lr0.001_h256,lstm,raw,scratch,mlp64,0.001,0.3,256,,64,10,8,0.9824,0.9929,2.38,2.5,0.0105
+lstm_raw_lr0.003_h128,lstm,raw,scratch,mlp64,0.003,0.3,128,,64,10,10,0.9767,0.9922,2.13,2.6,0.0155
+rnn_pre_lr0.001_h128,rnn,pre,scratch,mlp64,0.001,0.3,128,,64,10,10,0.9281,0.9392,2.04,1.8,0.0111
+rnn_pre_lr0.001_h256,rnn,pre,scratch,mlp64,0.001,0.3,256,,64,10,10,0.9138,0.9092,2.11,1.6,-0.0046
+rnn_pre_lr0.003_h128,rnn,pre,scratch,mlp64,0.003,0.3,128,,64,10,10,0.9025,0.9153,2.04,1.6,0.0128
+rnn_raw_lr0.001_h128,rnn,raw,scratch,mlp64,0.001,0.3,128,,64,10,9,0.9342,0.9424,2.04,2.5,0.0082
+rnn_raw_lr0.001_h256,rnn,raw,scratch,mlp64,0.001,0.3,256,,64,10,9,0.9239,0.9349,2.11,2.5,0.011
+rnn_raw_lr0.003_h128,rnn,raw,scratch,mlp64,0.003,0.3,128,,64,10,7,0.9241,0.9303,2.04,2.5,0.0062
